@@ -34,7 +34,7 @@ public class Graph {
             System.out.print(current + " ");
 
             for (Vertex neighbor : adjacencyList.getOrDefault(current, new ArrayList<>())) {
-                if (!visited.contains(neighbor.getId())) {
+                if  (!visited.contains(neighbor.getId())) {
                     visited.add(neighbor.getId());
                     queue.add(neighbor.getId());
                 }
