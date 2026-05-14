@@ -1,0 +1,19 @@
+Project Overview: Graph Traversal System.
+Algorithms used: BFS (Breadth-First Search) and DFS (Depth-First Search).
+Representation: Adjacency List using HashMap.
+
+Algorithm Descriptions:
+BFS: Visits nodes layer by layer using a Queue (FIFO). Useful for finding the shortest path in unweighted graphs. Time complexity: O(V + E).
+DFS: Visits nodes by going as deep as possible before backtracking. Implemented using recursion (Stack). Useful for pathfinding and cycle detection. Time complexity: O(V + E).
+
+Experimental Results:
+| Graph Size | BFS Time  | DFS Time |
+|------------|-----------|----------|
+| 10 nodes   | 666875 ns | 157583 ns|
+| 30 nodes   | 171917 ns | 161583 ns|
+| 100 nodes  | 1067083 ns| 1196416 ns|
+
+Reflection:
+During the experiment, I observed that BFS and DFS perform similarly on small graphs.
+Both algorithms have linear time complexity relative to the number of vertices and edges.
+The use of an Adjacency List is more memory-efficient for sparse graphs compared to an Adjacency Matrix.
